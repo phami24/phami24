@@ -1,95 +1,71 @@
-# 👋 Hey there, I'm Minh
+# Minh Pham
 
-💡 **Quick Intro**
+### Software Engineer · Product Engineering · IoT Systems
 
-* 🔭 Software developer focusing on **AI-driven systems & automation**
-* 🧠 Interested in **self-learning AI, IoT, drones, and robotics**
-* ⚙️ Working with **React (Vite), NestJS, Node.js, Python, Docker**
-* 🧩 Building **modular backend architecture & event-driven systems**
-* 🎯 Goal: Create **intelligent systems that can learn, manage data, and automate workflows**
-* 🌱 Currently exploring: **Computer Vision, Robotics, and Embedded AI**
-* 💬 Open to discussions about **AI pipelines, backend design, IoT infrastructure**
+I build software systems that connect applications, backend infrastructure, and real-world devices.
+
+Currently focused on full-stack development, backend architecture, IoT integration, and intelligent automation.
 
 ---
 
-# 🚀 Tech Stack
+### About
 
-## 🖥️ Frontend
+- Building full-stack applications and backend services.
+- Designing modular systems and event-driven architectures.
+- Working with IoT devices, sensor networks, and hardware integration.
+- Exploring AI-powered workflows, computer vision, and edge intelligence.
+- Interested in turning complex technical ideas into practical products.
 
-![React](https://img.shields.io/badge/-React-61DAFB?logo=react\&logoColor=white)
-![Vite](https://img.shields.io/badge/-Vite-646CFF?logo=vite\&logoColor=white)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?logo=next.js\&logoColor=white)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript\&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/-TailwindCSS-38B2AC?logo=tailwind-css\&logoColor=white)
-![Ant Design](https://img.shields.io/badge/-AntDesign-0170FE?logo=ant-design\&logoColor=white)
+### Tech Stack
 
----
+**Frontend**
+  
+React · Next.js · TypeScript · Vite · Tailwind CSS
 
-## ⚙️ Backend & Infrastructure
+**Backend & Data**
 
-![Node.js](https://img.shields.io/badge/-Node.js-339933?logo=node.js\&logoColor=white)
-![NestJS](https://img.shields.io/badge/-NestJS-E0234E?logo=nestjs\&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?logo=python\&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/-RabbitMQ-FF6600?logo=rabbitmq\&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?logo=postgresql\&logoColor=white)
+Node.js · NestJS · Python · PostgreSQL · MongoDB · RabbitMQ
 
----
+**Systems & Infrastructure**
 
-## 🤖 AI / Automation Interests
+Linux · Docker · Nginx · REST APIs · Event-driven Architecture
 
-* Self-training AI systems
-* NLP pipelines (BERT fine-tuning)
-* AI workflow orchestration
-* Data ingestion & semantic search
-* AI-driven automation bots
+**IoT & Embedded**
 
----
+ESP32 · ESP8266 · Arduino · BLE · MQTT · Sensor Integration
 
-## 📡 IoT & Robotics
+**Engineering Interests**
 
-* ESP32 / Arduino experiments
-* Sensor-based monitoring systems
-* Drone automation & flight scripting
-* BLE / I2C device integration
-* Edge AI concepts
+GIS · Computer Vision · Robotics · AI Automation · Distributed Systems
 
 ---
 
-## 🐳 DevOps & Deployment
+### What I'm Exploring
 
-![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker\&logoColor=white)
-![Nginx](https://img.shields.io/badge/-Nginx-009639?logo=nginx\&logoColor=white)
-![Linux](https://img.shields.io/badge/-Linux-FCC624?logo=linux\&logoColor=black)
-
-* Multi-service Docker deployments
-* Reverse proxy architecture
-* Microservices networking
-* CI-friendly environments
-* Server monitoring & automation
+| Area | Focus |
+|---|---|
+| Backend Engineering | Modular architecture, scalability, system design |
+| AI Engineering | AI agents, automation, data pipelines |
+| IoT Systems | Device communication, telemetry, sensor integration |
+| Robotics | Drone systems, embedded software, automation |
+| Data Engineering | Data ingestion, geospatial data, information processing |
 
 ---
 
-## 📊 GitHub Analytics
+### GitHub Activity
 
-![Minh's GitHub stats](https://github-readme-stats.vercel.app/api?username=phami24\&show_icons=true\&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=phami24\&layout=compact\&theme=radical)
-
----
-
-## 🎯 Current Focus
-
-* 🧠 Self-learning AI system
-* 🤖 Drone automation via code
-* 📡 IoT data collection platform
-* 🏗️ Scalable backend architecture
-* ⚡ Event-driven microservices
+<p align="left">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=phami24&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=phami24&layout=compact&hide_border=true&theme=transparent" />
+</p>
 
 ---
 
-## 📫 Reach Me
+### Connect
 
-* 📧 Email: [buibinhminhpham2004@gmail.com](mailto:buibinhminhpham2004@gmail.com)
+- Email: [buibinhminhpham2004@gmail.com](mailto:buibinhminhpham2004@gmail.com)
+- GitHub: [@phami24](https://github.com/phami24)
 
 ---
 
-⭐ *"Building systems that think, learn, and automate."*
+*"Engineering systems that connect software, intelligence, and the physical world."
